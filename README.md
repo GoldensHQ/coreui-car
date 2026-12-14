@@ -1,3 +1,4 @@
+# coreui-car development as separate project have been stopped. development continues as part of https://github.com/GoldensHQ/xbuild
 # coreui-car
 
 Pure-Python (stdlib-only) **reader and writer for Apple CoreUI compiled asset
